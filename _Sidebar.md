@@ -1,1 +1,4 @@
-[Shortcuts](Shortcuts)
+**Help**
+* [[References]]
+* [[Shortcuts]]
+* [[Plugins]]
