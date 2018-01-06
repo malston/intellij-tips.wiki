@@ -4,7 +4,7 @@
 * [Keyboard Shortcuts and Mouse Reference](https://www.jetbrains.com/help/idea/keyboard-shortcuts-and-mouse-reference.html)
 * [Download Default Keymap Reference Card](https://resources.jetbrains.com/storage/products/intellij-idea/docs/IntelliJIDEA_ReferenceCard.pdf)
 
-## Favorite Shortcuts
+## Favorites
 
 **Shift+Cmd+A** Start typing to get a list of suggested actions
 
