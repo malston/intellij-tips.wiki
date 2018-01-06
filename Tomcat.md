@@ -1,4 +1,4 @@
-Deploying exploded war with Tomcat in Intellij
+### Deploying exploded war with Tomcat in Intellij
 
 This cannot be done if you deploy a war with IntelliJ IDEA. However, it can be if you deploy an exploded war. In IDEA:
 1. open your Tomcat Run/Debug configuration (Run > Edit Configurations)
