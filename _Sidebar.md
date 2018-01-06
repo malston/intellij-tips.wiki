@@ -1,1 +1,1 @@
-[Shortcuts](shortcuts.md)
+[Shortcuts](Shortcuts)
