@@ -1,4 +1,4 @@
-# Intellij Cheatsheet
+## Keyboard Shortcuts
 
 * [Mastering IntelliJ IDEA keyboard shortcuts](https://www.jetbrains.com/help/idea/mastering-intellij-idea-keyboard-shortcuts.html)
 * [Keyboard Shortcuts and Mouse Reference](https://www.jetbrains.com/help/idea/keyboard-shortcuts-and-mouse-reference.html)
