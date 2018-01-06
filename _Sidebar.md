@@ -4,5 +4,5 @@
 * [[Plugins]]
 
 **Tutorials**
-* [Setup DevTools](Spring Boot DevTools)
+* [Setup Spring Boot DevTools](SpringB oot DevTools)
 * [Deploying Exploded WAR with Tomcat](Tomcat#deploying-exploded-war-with-tomcat-in-intellij)
