@@ -1,4 +1,4 @@
-**Help**
+**Quick Links**
 * [[References]]
 * [[Shortcuts]]
 * [[Plugins]]
