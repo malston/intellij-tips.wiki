@@ -5,4 +5,4 @@
 
 **Tutorials**
 * [[Spring Boot DevTools]]
-* [[Tomcat#deploying-exploded-war-with-tomcat-in-intellij]]
+* [Deploying Exploded WAR with Tomcat][Tomcat#deploying-exploded-war-with-tomcat-in-intellij]
