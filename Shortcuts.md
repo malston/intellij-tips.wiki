@@ -40,3 +40,4 @@
 
 **Fn+Cmd+Left Arrow** - Go to top of screen
 
+**Cmd+F12** Navigate File Structure to find methods in a class hierarchy
