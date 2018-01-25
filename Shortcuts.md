@@ -16,6 +16,16 @@
 
 **Cmd+Option+V** - Introduce variable refactor
 
+**Cmd+Option+P** - Introduce parameter refactor
+
+**Cmd+Option+C** - Introduce constant refactor
+
+**Cmd+Option+F** - Introduce field refactor
+
+**Cmd+Option+M** - Introduce method refactor
+
+**Cmd+Option+N** - Inline refactor
+
 **Option+Cmd+L** - Reformat Code
 
 **Ctrl+Option+O** - Optimize Imports
