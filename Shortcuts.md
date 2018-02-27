@@ -40,6 +40,10 @@
 
 **Shift+F6** - Rename
 
+**Cmd+Shift+Minus** - Collapse all code blocks
+
+**Cmd+Minus** - Collapse current code block
+
 ### Navigation
 
 **Fn+Cmd+Shift+Right Arrow** - Select all from cursor down
